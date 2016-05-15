@@ -83,6 +83,7 @@ Put those three files in your current working directory and issue:
 docker run \
 --name asterisk \
 -h asterisk \
+-p 4569:4569/udp \
 -p 5060:5060/udp \
 -p 10001:10001/udp \
 -v $(pwd)/sip.conf:/etc/asterisk/sip.conf \
